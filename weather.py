@@ -1,4 +1,4 @@
-import pandas as pd
+import pandas as panda
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
